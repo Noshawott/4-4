@@ -93,15 +93,12 @@ function animate()
 	//---------Objective: Get the blue pearl----------------------------------------------------------------------------------------------------
 	//---------Add to the following condition so that when you hold "s" you climb down through the platform. 
 	
-	
-
-	while(platform1.hitTestPoint(player.bottom()) && player.vy >=0 )
+	while(platform1.hitTestPoint(player.bottom()) && player.vy >=0 && s != true)
 	{
 		player.canJump = true;
 		player.y--;
 		player.vy = 0;
 	}
-	
 	
 
 
@@ -127,4 +124,3 @@ function animate()
 	player.drawDebug();
 	goal.drawCircle();
 }
-
